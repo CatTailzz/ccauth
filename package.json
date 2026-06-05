@@ -1,0 +1,17 @@
+{
+  "name": "ccauth",
+  "version": "1.0.0",
+  "description": "在多个 Claude Code 账号之间秒切（macOS / Linux / Windows）",
+  "type": "module",
+  "bin": {
+    "ccauth": "ccauth.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "ccauth.mjs",
+    "README.md"
+  ],
+  "license": "MIT"
+}
